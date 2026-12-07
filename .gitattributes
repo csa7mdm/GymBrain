@@ -1,0 +1,4 @@
+# Ensure GitHub Linguist scores application source (C#/TypeScript) rather than generated HTML/reports
+*.html linguist-generated=true
+**/Migrations/** linguist-generated=true
+**/*.Designer.cs linguist-generated=true
