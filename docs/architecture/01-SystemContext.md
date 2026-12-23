@@ -21,7 +21,7 @@ The core GymBrain system providing AI-powered fitness coaching capabilities.
   - OpenRouter for model routing and fallback
 - **Exercise Metadata Service**: External API for exercise database and metadata
 - **Frontend Hosting**: Firebase Hosting serving React/TypeScript SPA
-- **API Hosting**: Railway hosting .NET 9 minimal API
+- **API Hosting**: Railway hosting .NET 10 minimal API
 - **Payment Processor** (Future): Stripe/PayPal for premium subscriptions
 - **Email Service** (Future): SendGrid/SMTP for notifications and newsletters
 - **Analytics & Monitoring**: 

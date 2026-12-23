@@ -17,7 +17,7 @@
   - Cache data for offline capability (future)
 
 #### 2. **API Application**
-- **Technology**: .NET 9, ASP.NET Core Minimal API, C#
+- **Technology**: .NET 10, ASP.NET Core Minimal API, C#
 - **Description**: The backend API that handles all business logic, data access, and external integrations.
   - Endpoints: Auth, Workout, Nutrition, Profile, Telemetry, Vault (for API keys)
   - Features: JWT authentication, validation, caching, logging, error handling

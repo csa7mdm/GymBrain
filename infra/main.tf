@@ -129,9 +129,9 @@ resource "azurerm_app_service" "gymbrain_api" {
   app_service_plan_id = azurerm_app_service_plan.gymbrain_api.id
 
   site_config {
-    linux_fx_version = "DOTNET|9.0"
+    linux_fx_version = "DOTNET|10.0"
     application_stack {
-      dot_net_version = "v9.0"
+      dot_net_version = "v10.0"
     }
     always_on = true
     ftps_state = "Disabled"

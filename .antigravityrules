@@ -9,7 +9,7 @@
 project_name: GymBrain
 project_type: AI-Powered Fitness Coaching Platform
 version: "1.0.0-alpha"
-language: C# (.NET 9), TypeScript (React), Dart (Flutter — future)
+language: C# (.NET 10), TypeScript (React), Dart (Flutter — future)
 
 # ARCHITECTURE
 architecture: Clean Architecture (Domain → Application → Infrastructure → API)

@@ -6,9 +6,9 @@
 
 ## Project Overview
 
-GymBrain is an AI fitness coaching platform with a production React frontend on Firebase Hosting and a production .NET 9 API on Railway.
+GymBrain is an AI fitness coaching platform with a production React frontend on Firebase Hosting and a production .NET 10 API on Railway.
 
-- Backend: .NET 9 Minimal API
+- Backend: .NET 10 Minimal API
 - Frontend: React + TypeScript + Vite
 - Database: PostgreSQL
 - Cache: Redis

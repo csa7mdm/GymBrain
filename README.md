@@ -4,9 +4,9 @@
 
 **AI-Powered Fitness Coaching Platform**
 
-*Personalized workout generation, nutrition planning, and progress tracking with a .NET 9 API and React client*
+*Personalized workout generation, nutrition planning, and progress tracking with a .NET 10 API and React client*
 
-[![.NET 9](https://img.shields.io/badge/.NET-9.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
+[![.NET 10](https://img.shields.io/badge/.NET-10.0-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://neon.tech/)
@@ -67,7 +67,7 @@ graph TB
     end
 
     subgraph "API Layer"
-        API["GymBrain API<br/>.NET 9 Minimal APIs"]
+        API["GymBrain API<br/>.NET 10 Minimal APIs"]
         DOCS["Scalar / OpenAPI"]
     end
 
@@ -150,7 +150,7 @@ Dependency Rule: Outer layers depend on inner layers. Never the reverse.
 
 - Feature-oriented MediatR handlers and FluentValidation are implemented within the layered solution.
 - [`Result` and `Result<T>`](src/GymBrain.Domain/Common/Result.cs) exist with typed errors and unit tests. Login and registration return typed Results with `Error` objects; other handlers still use DTOs and exceptions. Refresh tokens and a platform-wide Result migration remain planned.
-- C4 documents and ADRs are linked below. The .NET 9 CI workflow builds/tests and builds the API image for pushes and pull requests to master/develop. Terraform is an incomplete Azure proposal, not the Railway deployment configuration.
+- C4 documents and ADRs are linked below. The .NET 10 CI workflow builds/tests and builds the API image for pushes and pull requests to master/develop. Terraform is an incomplete Azure proposal, not the Railway deployment configuration.
 - Nutrition generation uses Redis for usage counters, not meal-plan payload caching or persistence.
 
 ### Request Flow
@@ -196,7 +196,7 @@ The repository includes comprehensive architecture documentation:
 
 | Tool | Version | Purpose |
 |------|---------|---------|
-| [.NET SDK](https://dotnet.microsoft.com/download) | 9.0+ | Backend API |
+| [.NET SDK](https://dotnet.microsoft.com/download) | 10.0+ | Backend API |
 | [Node.js](https://nodejs.org/) | 20+ | React client |
 | [Docker](https://docker.com/) | 20+ | Local PostgreSQL + Redis |
 | [Git](https://git-scm.com/) | 2.x+ | Version control |
@@ -549,7 +549,7 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 ---
 
 <div align="center">
-  <strong>Built for production with .NET 9, React 19, Railway, Firebase, PostgreSQL, and Redis.</strong><br>
+  <strong>Built for production with .NET 10, React 19, Railway, Firebase, PostgreSQL, and Redis.</strong><br>
   <strong>Enhanced with Result pattern, vertical slice architecture, caching, testing, and DevOps automation.</strong>
 </div>
 ## Release readiness
